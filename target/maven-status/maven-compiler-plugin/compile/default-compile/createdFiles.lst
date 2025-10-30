@@ -1,0 +1,5 @@
+com\ecologistics\model\Envio.class
+com\ecologistics\service\EnvioService.class
+com\ecologistics\routes\FileRoute.class
+com\ecologistics\App.class
+com\ecologistics\routes\ApiRoute.class
